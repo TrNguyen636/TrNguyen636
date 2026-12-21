@@ -1,13 +1,11 @@
-# Vu Truong Nguyen
+<h1 align="center">Vu Truong Nguyen</h1>
 
-<h1 align="center">Vu Truong Nguyen\</h1>
+<h3 align="center">Backend & Full-stack Developer</h3>
 
-<h3 align="center">Backend & Full-stack Developer\</h3>
-
-<p align="center">   Software Engineering Student · Vietnam \</p>
+<p align="center">Software Engineering Student · Vietnam</p>
 
 <p align="center">
-&#x20; \<i>Building reliable software, one project at a time.\</i>
+  <i>Building reliable software, one project at a time.</i>
 </p>
 
 ---
@@ -45,7 +43,6 @@ I enjoy building practical applications, exploring system architecture, and lear
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 
-
 ## Featured Projects
 
 ### VietLens
@@ -60,7 +57,7 @@ A mobile application for discovering and exploring Vietnamese cultural heritage 
 
 An IT support and ticket management application designed to organize support requests and streamline helpdesk workflows.
 
-**Technologies:** Backend Development, Frontend Development, Docker.
+**Technologies:** Spring Boot, Java, MySQL, React, Vite, Tailwind CSS, Nginx, Docker Compose.
 
 [View Repository](https://github.com/TrNguyen636/It-helpdesk-lite)
 
@@ -76,16 +73,16 @@ An IT support and ticket management application designed to organize support req
 ## Connect With Me
 
 <p align="left">
-&#x20; \<a href="[https://github.com/TrNguyen636](https://github.com/TrNguyen636)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/truong-nguyen-vu-81b085439](https://www.linkedin.com/in/truong-nguyen-vu-81b085439)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
+  <a href="https://github.com/TrNguyen636">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/truong-nguyen-vu-81b085439">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-&#x20; \<i>Learning by building. Improving through experience.\</i>
+  <i>Learning by building. Improving through experience.</i>
 </p>
